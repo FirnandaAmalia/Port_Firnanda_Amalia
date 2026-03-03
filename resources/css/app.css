@@ -1,0 +1,42 @@
+@import url("https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;1,300&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --bg: #0f0e0c;
+        --text: #e8e4dc;
+        --accent: #c9b99a;
+        --muted: rgba(232, 228, 220, 0.5);
+        --border: rgba(201, 185, 154, 0.18);
+    }
+
+    body {
+        background-color: var(
+            --bg
+        ) !important; /* Paksa pake warna gelap kita */
+        color: var(--text);
+        font-family: "Syne", sans-serif;
+        overflow-x: hidden;
+    }
+}
+
+@layer components {
+    .font-mono {
+        font-family: "DM Mono", monospace;
+    }
+}
+
+/* Scrollbar tetep di luar layer gak papa */
+::-webkit-scrollbar {
+    width: 5px;
+}
+::-webkit-scrollbar-track {
+    background: var(--bg);
+}
+::-webkit-scrollbar-thumb {
+    background: var(--accent);
+    border-radius: 10px;
+}
